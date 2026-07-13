@@ -20,7 +20,7 @@ root@sellzen:~$ whoami
 
 ### the record
 
-top 1% TryHackMe · 150+ rooms completed
+top 1% TryHackMe · 150+ rooms completed · CompTIA A+ & Tech+ certified
 
 ### stack
 

@@ -28,4 +28,4 @@ top 1% TryHackMe · 150+ rooms completed · CompTIA A+ & Tech+ certified
 
 <sub>*still building.*</sub>
 
-![freed-sellzen](https://media1.tenor.com/m/ssRunhv-C10AAAAC/freed-sellzen.gif)
+

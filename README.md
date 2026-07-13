@@ -6,7 +6,7 @@
 
 ```
 root@sellzen:~$ whoami
-[+] cybersecurity, self-taught, grinding daily
+[+] cybersecurity, self-taught
 [+] TryHackMe top 1% global
 [+] embedded systems / PCB design
 [+] building pentest hardware from scratch
@@ -17,7 +17,6 @@ root@sellzen:~$ whoami
 - **offensive security** — TryHackMe CTFs, Linux fundamentals, box after box after box
 - **hardware** — learning PCB design and embedded systems to hand-build custom pentesting tools (Flipper Zero variants, RFID cloners, keystroke injectors)
 - **building in public** — Zero Signature, a cybersecurity hardware brand, estimated launch 2026
-- **infra** — CachyOS + Hyprland daily driver, REMnux malware analysis lab in VirtualBox
 
 ### the record
 
